@@ -1,17 +1,15 @@
 import { CheckCircle2, GraduationCap, MapPin } from "lucide-react";
 
 import { highlights, profile, stats } from "@/data/portfolio";
-import { ProfilePhoto } from "./ProfilePhoto";
 import { Reveal } from "./Reveal";
 import { Section } from "./Section";
 
 export function About() {
   return (
     <Section id="about" eyebrow="About Me" title="Engineer by training, builder by habit.">
-      <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-        <Reveal className="space-y-5">
-          <ProfilePhoto className="mx-auto max-w-xs lg:max-w-none" />
-          <div className="glass rounded-2xl p-5">
+      <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
+        <Reveal className="lg:sticky lg:top-24">
+          <div className="glass rounded-2xl p-6">
             <div className="flex items-start gap-3">
               <GraduationCap className="mt-0.5 size-5 shrink-0 text-brand-2" aria-hidden />
               <div className="min-w-0">

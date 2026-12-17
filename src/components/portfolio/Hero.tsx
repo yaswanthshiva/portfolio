@@ -5,6 +5,7 @@ import { ProfilePhoto } from "./ProfilePhoto";
 import { ResumeButton } from "./ResumeButton";
 import { Reveal } from "./Reveal";
 import { SocialLinks } from "./SocialLinks";
+import { TypewriterName } from "./TypewriterName";
 
 export function Hero() {
   return (
@@ -27,7 +28,7 @@ export function Hero() {
 
           <p className="mt-8 text-lg font-medium text-muted-foreground">Hello, I'm</p>
           <h1 className="mt-2 text-4xl font-bold leading-[1.05] text-foreground sm:text-6xl lg:text-7xl">
-            Varanasi <span className="text-brand-gradient">Yaswanth Shiva</span>
+            <TypewriterName prefix="Varanasi " highlight="Yaswanth Shiva" />
           </h1>
           <p className="mt-5 font-display text-xl font-semibold text-foreground sm:text-2xl">
             {profile.role}
