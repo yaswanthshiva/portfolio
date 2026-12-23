@@ -1,8 +1,12 @@
 import { useEffect, useState } from "react";
 
+import { cn } from "@/lib/utils";
+
 interface TypewriterNameProps {
   prefix: string;
   highlight: string;
+  className?: string;
+  highlightClassName?: string;
   typeSpeedMs?: number;
   eraseSpeedMs?: number;
   holdMs?: number;
@@ -13,6 +17,8 @@ interface TypewriterNameProps {
 export function TypewriterName({
   prefix,
   highlight,
+  className,
+  highlightClassName = "text-brand-gradient",
   typeSpeedMs = 75,
   eraseSpeedMs = 45,
   holdMs = 2800,
@@ -76,16 +82,16 @@ export function TypewriterName({
   const typedHighlight = count > prefix.length ? highlight.slice(0, count - prefix.length) : "";
 
   return (
-    <span className="relative block">
+    <span className={cn("relative block", className)}>
       <span className="sr-only">{fullText}</span>
       <span aria-hidden className="invisible block select-none">
         {prefix}
-        <span className="text-brand-gradient">{highlight}</span>
+        <span className={highlightClassName}>{highlight}</span>
       </span>
       <span aria-hidden className="absolute inset-0 block">
         {typedPrefix}
-        {typedHighlight ? <span className="text-brand-gradient">{typedHighlight}</span> : null}
-        <span className="animate-blink ml-1 inline-block h-[0.85em] w-[3px] translate-y-[0.06em] rounded-full bg-brand-2 motion-reduce:hidden" />
+        {typedHighlight ? <span className={highlightClassName}>{typedHighlight}</span> : null}
+        <span className="animate-blink ml-1 inline-block h-[0.8em] w-[3px] translate-y-[0.06em] rounded-full bg-brand-2 motion-reduce:hidden" />
       </span>
     </span>
   );

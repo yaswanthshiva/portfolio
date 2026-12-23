@@ -52,17 +52,20 @@ export function Navbar() {
           <span className="hidden sm:inline">Yaswanth Shiva</span>
         </a>
 
-        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
+        <nav
+          aria-label="Main"
+          className="hidden items-center gap-0.5 rounded-full border border-white/15 bg-card/70 px-2 py-1.5 backdrop-blur-md shadow-[inset_0_1px_0_0_rgba(255,255,255,0.08)] lg:flex"
+        >
           {navItems.map((item) => (
             <a
               key={item.id}
               href={`#${item.id}`}
               aria-current={active === item.id ? "true" : undefined}
               className={cn(
-                "rounded-full px-3 py-1.5 text-sm font-medium transition-colors",
+                "rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors",
                 active === item.id
-                  ? "bg-accent text-foreground"
-                  : "text-muted-foreground hover:text-foreground",
+                  ? "bg-white/10 text-foreground"
+                  : "text-foreground/80 hover:text-foreground",
               )}
             >
               {item.label}

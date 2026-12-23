@@ -16,8 +16,13 @@ describe("owner-provided portfolio information", () => {
     expect(stats.find((stat) => stat.label === "Internships")?.value).toBe("3");
   });
 
-  it("keeps the unprovided AIMTechnologies certificate unavailable", () => {
-    expect(internships.find((job) => job.company === "AIMTechnologies")?.certificateUrl).toBeNull();
+  it("includes the resume-provided certificate links for Infosys Springboard and AIMTechnologies", () => {
+    expect(internships.find((job) => job.company === "Infosys Springboard")?.certificateUrl).toBe(
+      "https://drive.google.com/file/d/1vLuiHAF5JomIHT0ZzsPSskrIb9FRpIoL/view?usp=sharing",
+    );
+    expect(internships.find((job) => job.company === "AIMTechnologies")?.certificateUrl).toBe(
+      "https://drive.google.com/file/d/12TpKL05pGzOPT2QwarHGo3r6Pv6KgZjR/view?usp=drivesdk",
+    );
   });
 
   it.each([
@@ -25,6 +30,7 @@ describe("owner-provided portfolio information", () => {
       "neuroforge",
       "https://github.com/yaswanthshiva/Enterprise-Software-life-cycle-and-devops-management-system",
     ],
+    ["mini-crm", "https://github.com/yaswanthshiva/FUTURE_FS_02"],
     [
       "smart-agriculture",
       "https://github.com/yaswanthshiva/IOT/tree/main/Smart%20irrigation%20system",

@@ -12,7 +12,7 @@ export function Certifications() {
       eyebrow="Certifications & Achievements"
       title="Credentials and coding milestones."
     >
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {certifications.map((cert, index) => (
           <Reveal key={cert.title} delay={index * 60}>
             <article className="glass glass-hover flex h-full flex-col rounded-2xl p-5">

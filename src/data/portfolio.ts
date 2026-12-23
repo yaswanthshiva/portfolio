@@ -10,7 +10,7 @@ export type ProjectCategory = "Full Stack" | "AI/ML" | "IoT";
 
 export const assets = {
   /** Profile photograph URL. */
-  profilePhoto: "/profile-photo.jpeg" as string | null,
+  profilePhoto: "/profile-photo.png" as string | null,
   /** Resume PDF URL. */
   resume: "/resume.pdf" as string | null,
   /** File name the visitor gets when downloading the resume. */
@@ -117,7 +117,9 @@ export const internships = [
       "Integrated project management workflows for requirements, user stories, sprint planning, and task tracking.",
     ],
     /** Certificate link: replace null with the URL. */
-    certificateUrl: null as string | null,
+    certificateUrl:
+      "https://drive.google.com/file/d/1vLuiHAF5JomIHT0ZzsPSskrIb9FRpIoL/view?usp=sharing" as
+        string | null,
   },
   {
     company: "AIMTechnologies",
@@ -129,7 +131,9 @@ export const internships = [
       "Built dynamic, component-driven frontends using React.js, improving UI performance and reusability.",
       "Integrated RESTful backend services with Node.js and MongoDB for scalable and efficient data management.",
     ],
-    certificateUrl: null as string | null,
+    certificateUrl:
+      "https://drive.google.com/file/d/12TpKL05pGzOPT2QwarHGo3r6Pv6KgZjR/view?usp=drivesdk" as
+        string | null,
   },
   {
     company: "1Stop.ai",
@@ -244,17 +248,15 @@ export const projects: Project[] = [
     category: "Full Stack",
     featured: false,
     description:
-      "Developed a full-stack CRM application to manage and track client leads, streamline sales workflows, and organize customer information.",
-    technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
+      "Created a full-stack CRM with lead tracking, assignment, activity timelines, filtering, 3 KPIs, and 2 custom charts.",
+    technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "Mongoose", "JWT"],
     pointsTitle: "Key Features",
     points: [
-      "Lead creation and management.",
-      "Lead status updates.",
-      "Data filtering and organization.",
-      "React.js frontend with Node.js backend.",
-      "MongoDB integration for data storage.",
+      "Lead tracking, assignment, activity timelines, filtering, 3 KPIs, and 2 custom charts.",
+      "Engineered 9 REST APIs across 2 controllers and 2 MongoDB models.",
+      "Secured 7 endpoints with JWT and bcrypt.",
     ],
-    githubUrl: null,
+    githubUrl: "https://github.com/yaswanthshiva/FUTURE_FS_02",
     liveUrl: null,
     extraLinks: [],
   },
@@ -285,29 +287,41 @@ export const projectFilters: ("All" | ProjectCategory)[] = ["All", "Full Stack",
 
 export const certifications = [
   {
-    title: "AI Foundations Associate",
-    issuer: "Oracle University",
+    title: "Cambridge English Empower B2",
+    issuer: "Cambridge University",
     /** Certificate image and verification link: replace null when available. */
     imageUrl: null as string | null,
-    verifyUrl: null as string | null,
+    verifyUrl:
+      "https://drive.google.com/file/d/1DSOKInjP-abJT7fMwAZHpmEcJHZUkUtI/view?usp=drive_link" as
+        string | null,
+  },
+  {
+    title: "AI Foundations Associate",
+    issuer: "Oracle University",
+    imageUrl: null as string | null,
+    verifyUrl:
+      "https://drive.google.com/file/d/1yb7pHJuhkUZTJI2u52_5-lp72ico7S6x/view?usp=drive_link" as
+        string | null,
   },
   {
     title: "Java Programming",
     issuer: "GeeksforGeeks",
     imageUrl: null as string | null,
-    verifyUrl: null as string | null,
+    verifyUrl:
+      "https://media.geeksforgeeks.org/courses/certificates/1aecdf8a1083b5632da634b3289ce240.pdf" as
+        string | null,
   },
   {
     title: "SQL (Basic)",
     issuer: "HackerRank",
     imageUrl: null as string | null,
-    verifyUrl: null as string | null,
+    verifyUrl: "https://www.hackerrank.com/certificates/iframe/3f114ac08a94" as string | null,
   },
   {
     title: "Problem Solving (Intermediate)",
     issuer: "HackerRank",
     imageUrl: null as string | null,
-    verifyUrl: null as string | null,
+    verifyUrl: "https://www.hackerrank.com/certificates/iframe/5aeb4b2536b3" as string | null,
   },
 ];
 
